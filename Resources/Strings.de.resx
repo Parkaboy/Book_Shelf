@@ -72,6 +72,12 @@
   <data name="SearchTitleAuthorOrIsbn"><value>Titel, Autor oder ISBN suchen</value></data>
   <data name="Title"><value>Titel</value></data>
   <data name="UpdatedBookFormat"><value>{0} aktualisiert.</value></data>
+  <data name="AutomaticDatabaseBackups"><value>Automatische Datenbanksicherungen</value></data>
+  <data name="EnableAutomaticBackups"><value>Automatische Sicherungen aktivieren</value></data>
+  <data name="BackupFrequency"><value>Häufigkeit</value></data>
+  <data name="Daily"><value>Täglich</value></data>
+  <data name="Weekly"><value>Wöchentlich</value></data>
+  <data name="Monthly"><value>Monatlich</value></data>
   <data name="Configuration"><value>Konfiguration</value></data>
   <data name="Help"><value>Hilfe</value></data>
   <data name="ViewErrorLogs"><value>Fehlerprotokolle anzeigen</value></data>

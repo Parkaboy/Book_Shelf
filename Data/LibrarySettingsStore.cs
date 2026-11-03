@@ -14,11 +14,19 @@ public sealed class LibrarySettingsStore
 
     /// <summary>Creates the settings store and ensures its parent directory exists.</summary>
     public LibrarySettingsStore()
+        : this(Path.Combine(
+            Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
+            "Book Shelf",
+            "settings.json"))
     {
-        var applicationDataPath = Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData);
-        var bookShelfPath = Path.Combine(applicationDataPath, "Book Shelf");
-        Directory.CreateDirectory(bookShelfPath);
-        settingsPath = Path.Combine(bookShelfPath, "settings.json");
+    }
+
+    /// <summary>Creates a settings store at the supplied path.</summary>
+    public LibrarySettingsStore(string settingsPath)
+    {
+        ArgumentException.ThrowIfNullOrWhiteSpace(settingsPath);
+        this.settingsPath = Path.GetFullPath(settingsPath);
+        Directory.CreateDirectory(Path.GetDirectoryName(this.settingsPath)!);
     }
 
     /// <summary>Asynchronously reads saved preferences or returns defaults if none exist.</summary>

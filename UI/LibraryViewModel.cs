@@ -148,8 +148,10 @@ public sealed class LibraryViewModel : INotifyPropertyChanged, IDisposable
     /// <summary>Saves a library folder selection and synchronizes its book files.</summary>
     public async Task SetLibraryFolderAsync(string folderPath)
     {
-        var settings = new LibrarySettings { LibraryFolderPath = Path.GetFullPath(folderPath) };
-        await new LibrarySettingsStore().SaveAsync(settings);
+        var settingsStore = new LibrarySettingsStore();
+        var settings = await settingsStore.LoadAsync();
+        settings.LibraryFolderPath = Path.GetFullPath(folderPath);
+        await settingsStore.SaveAsync(settings);
         LibraryFolder = settings.LibraryFolderPath;
         await SynchronizeAsync();
     }
