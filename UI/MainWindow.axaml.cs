@@ -8,6 +8,7 @@ using Avalonia.Input;
 using Avalonia.Platform.Storage;
 using Book_Shelf.Data;
 using Book_Shelf.Resources;
+using Book_Shelf.Services;
 using Book_Shelf.UI;
 using Serilog;
 
@@ -17,11 +18,16 @@ namespace Book_Shelf;
 public partial class MainWindow : Window
 {
     private readonly LibraryViewModel viewModel = new();
+    private readonly LibrarySettingsStore settingsStore = new();
+    private readonly AutomaticDatabaseBackupService automaticDatabaseBackupService;
 
     /// <summary>Initializes the window, binds the library view model, and registers lifecycle handlers.</summary>
     public MainWindow()
     {
         InitializeComponent();
+        automaticDatabaseBackupService = new AutomaticDatabaseBackupService(
+            settingsStore,
+            LibraryDbContext.GetDatabasePath());
         DataContext = viewModel;
         Opened += OnOpened;
         Closed += (_, _) => viewModel.Dispose();
@@ -35,6 +41,7 @@ public partial class MainWindow : Window
         try
         {
             await viewModel.InitializeAsync();
+            await TryAutomaticBackupAsync();
         }
         catch (Exception exception)
         {
@@ -60,6 +67,26 @@ public partial class MainWindow : Window
         if (folders.Count > 0 && folders[0].TryGetLocalPath() is string folderPath)
         {
             await viewModel.SetLibraryFolderAsync(folderPath);
+            await TryAutomaticBackupAsync(folderPath);
+        }
+    }
+
+    private async Task TryAutomaticBackupAsync(string? selectedLibraryFolderPath = null)
+    {
+        try
+        {
+            var settings = await settingsStore.LoadAsync();
+            var libraryFolderPath = selectedLibraryFolderPath ?? settings.LibraryFolderPath;
+            if (string.IsNullOrWhiteSpace(libraryFolderPath) || !Directory.Exists(libraryFolderPath))
+            {
+                return;
+            }
+
+            await automaticDatabaseBackupService.BackupIfDueAsync(libraryFolderPath);
+        }
+        catch (Exception exception)
+        {
+            Log.Error(exception, "Failed to create an automatic database backup");
         }
     }
 

@@ -28,7 +28,7 @@
   <data name="LanguageItalian"><value>Italienisch</value></data>
   <data name="LibraryIsUpToDate"><value>Die Bibliothek ist aktuell.</value></data>
   <data name="LibraryIsUpToDateWithCount"><value>Die Bibliothek ist aktuell. Anzahl der Bücher: {0}</value></data>
-  <data name="LibraryUpdatedFormat"><value>Bibliothek aktualisiert: {0} Änderung(en).</value></data>
+  <data name="LibraryUpdatedFormat"><value>Bibliothek aktualisiert: {0} Änderung(en). Anzahl der Bücher: {1}</value></data>
   <data name="LoadingLibrary"><value>Ihre Bibliothek wird geladen...</value></data>
   <data name="OrderBy"><value>Sortieren nach</value></data>
   <data name="OrderByTitle"><value>Titel</value></data>
@@ -72,6 +72,12 @@
   <data name="SearchTitleAuthorOrIsbn"><value>Titel, Autor oder ISBN suchen</value></data>
   <data name="Title"><value>Titel</value></data>
   <data name="UpdatedBookFormat"><value>{0} aktualisiert.</value></data>
+  <data name="AutomaticDatabaseBackups"><value>Automatische Datenbanksicherungen</value></data>
+  <data name="EnableAutomaticBackups"><value>Automatische Sicherungen aktivieren</value></data>
+  <data name="BackupFrequency"><value>Häufigkeit</value></data>
+  <data name="Daily"><value>Täglich</value></data>
+  <data name="Weekly"><value>Wöchentlich</value></data>
+  <data name="Monthly"><value>Monatlich</value></data>
   <data name="Configuration"><value>Konfiguration</value></data>
   <data name="Help"><value>Hilfe</value></data>
   <data name="ViewErrorLogs"><value>Fehlerprotokolle anzeigen</value></data>

@@ -28,7 +28,7 @@
   <data name="LanguageItalian"><value>Italiano</value></data>
   <data name="LibraryIsUpToDate"><value>La raccolta è aggiornata.</value></data>
   <data name="LibraryIsUpToDateWithCount"><value>La raccolta è aggiornata. Numero di libri: {0}</value></data>
-  <data name="LibraryUpdatedFormat"><value>Raccolta aggiornata: {0} modifica/e.</value></data>
+  <data name="LibraryUpdatedFormat"><value>Raccolta aggiornata: {0} modifica/e. Numero di libri: {1}</value></data>
   <data name="LoadingLibrary"><value>Caricamento della raccolta...</value></data>
   <data name="OrderBy"><value>Ordina per</value></data>
   <data name="OrderByTitle"><value>Titolo</value></data>
@@ -72,6 +72,12 @@
   <data name="SearchTitleAuthorOrIsbn"><value>Cerca titolo, autore o ISBN</value></data>
   <data name="Title"><value>Titolo</value></data>
   <data name="UpdatedBookFormat"><value>{0} aggiornato.</value></data>
+  <data name="AutomaticDatabaseBackups"><value>Backup automatici del database</value></data>
+  <data name="EnableAutomaticBackups"><value>Attiva i backup automatici</value></data>
+  <data name="BackupFrequency"><value>Frequenza</value></data>
+  <data name="Daily"><value>Giornaliera</value></data>
+  <data name="Weekly"><value>Settimanale</value></data>
+  <data name="Monthly"><value>Mensile</value></data>
   <data name="Configuration"><value>Configurazione</value></data>
   <data name="Help"><value>Guida</value></data>
   <data name="ViewErrorLogs"><value>Visualizza i log degli errori</value></data>

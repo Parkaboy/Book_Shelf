@@ -73,6 +73,12 @@ public static class Strings
     public static string ImportDatabaseConfirmationMessage => GetString(nameof(ImportDatabaseConfirmationMessage));
     public static string DatabaseImported => GetString(nameof(DatabaseImported));
     public static string DatabaseImportFailed => GetString(nameof(DatabaseImportFailed));
+    public static string AutomaticDatabaseBackups => GetString(nameof(AutomaticDatabaseBackups));
+    public static string EnableAutomaticBackups => GetString(nameof(EnableAutomaticBackups));
+    public static string BackupFrequency => GetString(nameof(BackupFrequency));
+    public static string Daily => GetString(nameof(Daily));
+    public static string Weekly => GetString(nameof(Weekly));
+    public static string Monthly => GetString(nameof(Monthly));
     public static string SQLiteDatabase => GetString(nameof(SQLiteDatabase));
     public static string CleanDatabase => GetString(nameof(CleanDatabase));
     public static string CleanDatabaseConfirmationTitle => GetString(nameof(CleanDatabaseConfirmationTitle));

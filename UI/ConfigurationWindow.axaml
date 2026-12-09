@@ -5,8 +5,8 @@
         x:Class="Book_Shelf.UI.ConfigurationWindow"
         XYFocus.NavigationModes="Keyboard"
         Title="{x:Static resources:Strings.Configuration}"
-        Width="420"
-     Height="520"
+        Width="440"
+        Height="620"
         CanResize="False"
         WindowStartupLocation="CenterOwner">
     <StackPanel Margin="28" Spacing="12">
@@ -40,6 +40,21 @@
             <ComboBoxItem Tag="de" Content="{x:Static resources:Strings.LanguageGerman}" />
             <ComboBoxItem Tag="pt-BR" Content="{x:Static resources:Strings.LanguagePortugueseBrazil}" />
             <ComboBoxItem Tag="it" Content="{x:Static resources:Strings.LanguageItalian}" />
+        </ComboBox>
+        <TextBlock automation:AutomationProperties.HeadingLevel="2"
+               Text="{x:Static resources:Strings.AutomaticDatabaseBackups}"
+               FontWeight="SemiBold"
+               Margin="0,12,0,0" />
+        <CheckBox x:Name="AutomaticBackupsCheckBox"
+                  Content="{x:Static resources:Strings.EnableAutomaticBackups}"
+                  Click="AutomaticBackups_OnClick" />
+        <TextBlock Text="{x:Static resources:Strings.BackupFrequency}" />
+        <ComboBox x:Name="BackupFrequencyComboBox"
+                  automation:AutomationProperties.Name="{x:Static resources:Strings.BackupFrequency}"
+                  SelectionChanged="BackupFrequency_OnSelectionChanged">
+            <ComboBoxItem Tag="Daily" Content="{x:Static resources:Strings.Daily}" />
+            <ComboBoxItem Tag="Weekly" Content="{x:Static resources:Strings.Weekly}" />
+            <ComboBoxItem Tag="Monthly" Content="{x:Static resources:Strings.Monthly}" />
         </ComboBox>
     </StackPanel>
 

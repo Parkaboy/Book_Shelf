@@ -30,7 +30,7 @@
   <data name="LanguageItalian" xml:space="preserve"><value>Italian</value></data>
   <data name="LibraryIsUpToDate" xml:space="preserve"><value>Library is up to date.</value></data>
   <data name="LibraryIsUpToDateWithCount" xml:space="preserve"><value>Library is up to date. Number of books: {0}</value></data>
-  <data name="LibraryUpdatedFormat" xml:space="preserve"><value>Library updated: {0} change(s).</value></data>
+  <data name="LibraryUpdatedFormat" xml:space="preserve"><value>Library updated: {0} change(s). Number of books: {1}</value></data>
   <data name="LoadingLibrary" xml:space="preserve"><value>Loading your library...</value></data>
   <data name="OrderBy" xml:space="preserve"><value>Order by</value></data>
   <data name="OrderByTitle" xml:space="preserve"><value>Title</value></data>
@@ -57,6 +57,12 @@
   <data name="ImportDatabaseConfirmationMessage" xml:space="preserve"><value>This will replace your current database with the selected file. This cannot be undone.</value></data>
   <data name="DatabaseImported" xml:space="preserve"><value>Database imported successfully.</value></data>
   <data name="DatabaseImportFailed" xml:space="preserve"><value>Could not complete the database import. Check the error log.</value></data>
+  <data name="AutomaticDatabaseBackups" xml:space="preserve"><value>Automatic database backups</value></data>
+  <data name="EnableAutomaticBackups" xml:space="preserve"><value>Enable automatic backups</value></data>
+  <data name="BackupFrequency" xml:space="preserve"><value>Frequency</value></data>
+  <data name="Daily" xml:space="preserve"><value>Daily</value></data>
+  <data name="Weekly" xml:space="preserve"><value>Weekly</value></data>
+  <data name="Monthly" xml:space="preserve"><value>Monthly</value></data>
   <data name="SQLiteDatabase" xml:space="preserve"><value>SQLite database</value></data>
   <data name="CleanDatabase" xml:space="preserve"><value>Clean database data</value></data>
   <data name="CleanDatabaseConfirmationTitle" xml:space="preserve"><value>Clean database?</value></data>
