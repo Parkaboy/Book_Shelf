@@ -173,7 +173,7 @@ public sealed class LibraryViewModel : INotifyPropertyChanged, IDisposable
             await LoadBooksAsync();
             StatusMessage = changedBooks == 0
                 ? string.Format(Strings.LibraryIsUpToDateWithCount, TotalBookCount)
-                : string.Format(Strings.LibraryUpdatedFormat, changedBooks);
+                : string.Format(Strings.LibraryUpdatedFormat, changedBooks, TotalBookCount);
         }
         finally
         {
